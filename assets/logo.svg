@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="44" viewBox="0 0 180 44" fill="none">
+  <rect x="2" y="2" width="40" height="40" rx="10" fill="#1E3A8A"/>
+  <rect x="2" y="2" width="40" height="40" rx="10" stroke="#60A5FA" stroke-width="1.5"/>
+  <path d="M12 29L18 17L23 24L31 13" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="31" cy="13" r="2.8" fill="#60A5FA"/>
+  <text x="52" y="20" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">DATA ALCOTT</text>
+  <text x="52" y="34" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="500" fill="#93C5FD">SYSTEMS · AI-SS-009</text>
+</svg>

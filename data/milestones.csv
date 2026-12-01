@@ -1,0 +1,62 @@
+milestone_id,student_id,milestone_name,status,target_date,achieved_date,notes
+MLS-3001,DAS015035,Internship Registration,Achieved,2026-09-01,2026-09-01,Onboarding and credentials verified.
+MLS-3002,DAS015035,First Task Completion,Achieved,2026-09-19,2026-09-16,First assigned task completed and approved.
+MLS-3003,DAS015035,First Project Submission,Achieved,2026-10-13,2026-09-30,Core technical module submitted.
+MLS-3004,DAS015035,Mid-Internship Evaluation,Achieved,2026-11-02,2026-10-16,Mid-point mentor review completed.
+MLS-3005,DAS015035,Final Project Submission,Achieved,2026-12-02,2026-11-22,Final capstone deliverable submitted.
+MLS-3006,DAS015035,Internship Completion,In Progress,2026-12-25,,Awaiting final task completion for sign-off.
+MLS-3007,DAS015036,Internship Registration,Achieved,2026-09-01,2026-09-01,Onboarding and credentials verified.
+MLS-3008,DAS015036,First Task Completion,Achieved,2026-09-19,2026-09-15,First assigned task completed and approved.
+MLS-3009,DAS015036,First Project Submission,Achieved,2026-10-13,2026-10-04,Core technical module submitted.
+MLS-3010,DAS015036,Mid-Internship Evaluation,Achieved,2026-11-02,2026-10-23,Mid-point mentor review completed.
+MLS-3011,DAS015036,Final Project Submission,Achieved,2026-12-02,2026-11-27,Final capstone deliverable submitted.
+MLS-3012,DAS015036,Internship Completion,Achieved,2026-12-25,2026-11-27,All tasks completed; final sign-off granted.
+MLS-3013,DAS015037,Internship Registration,Achieved,2026-09-01,2026-09-01,Onboarding and credentials verified.
+MLS-3014,DAS015037,First Task Completion,Achieved,2026-09-19,2026-09-18,First assigned task completed and approved.
+MLS-3015,DAS015037,First Project Submission,Achieved,2026-10-13,2026-10-05,Core technical module submitted.
+MLS-3016,DAS015037,Mid-Internship Evaluation,Achieved,2026-11-02,2026-10-22,Mid-point mentor review completed.
+MLS-3017,DAS015037,Final Project Submission,In Progress,2026-12-02,,Final deliverable in active development.
+MLS-3018,DAS015037,Internship Completion,In Progress,2026-12-25,,Awaiting final task completion for sign-off.
+MLS-3019,DAS015038,Internship Registration,Achieved,2026-09-07,2026-09-07,Onboarding and credentials verified.
+MLS-3020,DAS015038,First Task Completion,Achieved,2026-09-25,2026-09-20,First assigned task completed and approved.
+MLS-3021,DAS015038,First Project Submission,Achieved,2026-10-19,2026-10-09,Core technical module submitted.
+MLS-3022,DAS015038,Mid-Internship Evaluation,Achieved,2026-11-08,2026-10-30,Mid-point mentor review completed.
+MLS-3023,DAS015038,Final Project Submission,In Progress,2026-12-08,,Final deliverable in active development.
+MLS-3024,DAS015038,Internship Completion,Pending,2026-12-31,,Scheduled milestone
+MLS-3025,DAS015039,Internship Registration,Achieved,2026-09-07,2026-09-07,Onboarding and credentials verified.
+MLS-3026,DAS015039,First Task Completion,Achieved,2026-09-25,2026-09-27,First assigned task completed and approved.
+MLS-3027,DAS015039,First Project Submission,In Progress,2026-10-19,,Draft project deliverable underway.
+MLS-3028,DAS015039,Mid-Internship Evaluation,Pending,2026-11-08,,Scheduled milestone
+MLS-3029,DAS015039,Final Project Submission,Pending,2026-12-08,,Scheduled milestone
+MLS-3030,DAS015039,Internship Completion,Pending,2026-12-31,,Scheduled milestone
+MLS-3031,DAS015040,Internship Registration,Achieved,2026-09-01,2026-09-01,Onboarding and credentials verified.
+MLS-3032,DAS015040,First Task Completion,Achieved,2026-09-19,2026-09-17,First assigned task completed and approved.
+MLS-3033,DAS015040,First Project Submission,Achieved,2026-10-13,2026-10-07,Core technical module submitted.
+MLS-3034,DAS015040,Mid-Internship Evaluation,Achieved,2026-11-02,2026-10-26,Mid-point mentor review completed.
+MLS-3035,DAS015040,Final Project Submission,In Progress,2026-12-02,,Final deliverable in active development.
+MLS-3036,DAS015040,Internship Completion,In Progress,2026-12-15,,Awaiting final task completion for sign-off.
+MLS-3037,DAS015041,Internship Registration,Achieved,2026-09-14,2026-09-14,Onboarding and credentials verified.
+MLS-3038,DAS015041,First Task Completion,Achieved,2026-10-02,2026-10-02,First assigned task completed and approved.
+MLS-3039,DAS015041,First Project Submission,In Progress,2026-10-26,,Draft project deliverable underway.
+MLS-3040,DAS015041,Mid-Internship Evaluation,Pending,2026-11-15,,Scheduled milestone
+MLS-3041,DAS015041,Final Project Submission,Pending,2026-12-15,,Scheduled milestone
+MLS-3042,DAS015041,Internship Completion,Pending,2026-12-31,,Scheduled milestone
+MLS-3043,DAS015042,Internship Registration,Achieved,2026-09-14,2026-09-14,Onboarding and credentials verified.
+MLS-3044,DAS015042,First Task Completion,Achieved,2026-10-02,2026-09-28,First assigned task completed and approved.
+MLS-3045,DAS015042,First Project Submission,Achieved,2026-10-26,2026-10-19,Core technical module submitted.
+MLS-3046,DAS015042,Mid-Internship Evaluation,In Progress,2026-11-15,,Mid-term evaluation review scheduled.
+MLS-3047,DAS015042,Final Project Submission,Pending,2026-12-15,,Scheduled milestone
+MLS-3048,DAS015042,Internship Completion,Pending,2026-12-31,,Scheduled milestone
+MLS-3049,DAS015043,Internship Registration,Achieved,2026-09-07,2026-09-07,Onboarding and credentials verified.
+MLS-3050,DAS015043,First Task Completion,Achieved,2026-09-25,2026-09-24,First assigned task completed and approved.
+MLS-3051,DAS015043,First Project Submission,Achieved,2026-10-19,2026-10-15,Core technical module submitted.
+MLS-3052,DAS015043,Mid-Internship Evaluation,Achieved,2026-11-08,2026-11-06,Mid-point mentor review completed.
+MLS-3053,DAS015043,Final Project Submission,In Progress,2026-12-08,,Final deliverable in active development.
+MLS-3054,DAS015043,Internship Completion,Pending,2026-12-31,,Scheduled milestone
+MLS-3055,DAS015044,Internship Registration,Achieved,2026-09-01,2026-09-01,Onboarding and credentials verified.
+MLS-3056,DAS015044,First Task Completion,Achieved,2026-09-19,2026-09-25,First assigned task completed and approved.
+MLS-3057,DAS015044,First Project Submission,In Progress,2026-10-13,,Draft project deliverable underway.
+MLS-3058,DAS015044,Mid-Internship Evaluation,Pending,2026-11-02,,Scheduled milestone
+MLS-3059,DAS015044,Final Project Submission,Pending,2026-12-02,,Scheduled milestone
+MLS-3060,DAS015044,Internship Completion,Pending,2026-12-20,,Scheduled milestone
+MLS-3061,DAS015035,Internship Registration,Achieved,2026-12-15,2026-12-01,Tracked internship milestone.

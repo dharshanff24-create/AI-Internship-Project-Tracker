@@ -1,0 +1,11 @@
+student_id,student_name,email,track,mentor,start_date,end_date,status
+DAS015035,Dharshan M.,dharshan.m@dataalcott.in,Applied AI & ML,Dr. Arvind Krishnan,2026-09-01,2026-12-31,Active
+DAS015036,Ananya Sharma,ananya.sharma@dataalcott.in,Data Science,Dr. Arvind Krishnan,2026-09-01,2026-12-31,Active
+DAS015037,Rohan Verma,rohan.verma@dataalcott.in,NLP Engineering,Priya Nair,2026-09-01,2026-12-31,Active
+DAS015038,Sneha Patel,sneha.patel@dataalcott.in,Computer Vision,Karthik Rao,2026-09-07,2026-12-31,Active
+DAS015039,Vikram Aditya,vikram.aditya@dataalcott.in,MLOps & Analytics,Priya Nair,2026-09-07,2026-12-31,Active
+DAS015040,Meera Iyer,meera.iyer@dataalcott.in,Applied AI & ML,Dr. Arvind Krishnan,2026-09-01,2026-12-15,Active
+DAS015041,Arjun Nair,arjun.nair@dataalcott.in,Data Science,Karthik Rao,2026-09-14,2026-12-31,Active
+DAS015042,Kavya Reddy,kavya.reddy@dataalcott.in,NLP Engineering,Priya Nair,2026-09-14,2026-12-31,Active
+DAS015043,Siddharth Menon,siddharth.menon@dataalcott.in,Computer Vision,Karthik Rao,2026-09-07,2026-12-31,Active
+DAS015044,Pooja Kulkarni,pooja.kulkarni@dataalcott.in,MLOps & Analytics,Dr. Arvind Krishnan,2026-09-01,2026-12-20,Active

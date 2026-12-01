@@ -1,0 +1,51 @@
+task_id,title,description,student_id,difficulty,status,assigned_date,deadline,completed_date,max_score
+TSK-1001,Python & Pandas Data Pipeline Setup,Build modular ETL pipeline for internship telemetry CSVs.,DAS015035,Beginner,Completed,2026-09-08,2026-09-18,2026-09-16,100
+TSK-1002,Exploratory Data Analysis & KPI Metrics,Analyze student cohort distributions using NumPy & Pandas.,DAS015035,Beginner,Completed,2026-09-20,2026-10-02,2026-09-30,100
+TSK-1003,Interactive Plotly Visualization Suite,Design interactive charts for task status and weekly velocity.,DAS015035,Intermediate,Completed,2026-10-05,2026-10-18,2026-10-16,100
+TSK-1004,At-Risk Detection Engine & Threshold Logic,Implement configurable completion threshold alerts and recommendations.,DAS015035,Intermediate,Completed,2026-10-20,2026-11-05,2026-11-03,100
+TSK-1005,Automated PDF & Excel Reporting Engine,Build ReportLab PDF and OpenPyXL multi-sheet exporters.,DAS015035,Advanced,Completed,2026-11-06,2026-11-24,2026-11-22,100
+TSK-1006,Final AI-SS-009 Dashboard Packaging & QA,"Complete end-to-end QA, README docs, and demo validation.",DAS015035,Advanced,In Progress,2026-11-25,2026-12-06,,100
+TSK-1007,SQL & CSV Data Normalization,Standardize multi-source customer retention datasets.,DAS015036,Beginner,Completed,2026-09-08,2026-09-18,2026-09-15,100
+TSK-1008,Cohort Retention Statistical Study,Compute 30/60/90-day cohort metrics with confidence intervals.,DAS015036,Intermediate,Completed,2026-09-22,2026-10-06,2026-10-04,100
+TSK-1009,Feature Engineering Pipeline,Create lag and rolling-window features for churn modeling.,DAS015036,Intermediate,Completed,2026-10-10,2026-10-25,2026-10-23,100
+TSK-1010,Gradient Boosting Benchmark,Evaluate cross-validated ROC-AUC across baseline models.,DAS015036,Advanced,Completed,2026-10-28,2026-11-14,2026-11-12,100
+TSK-1011,Executive Stakeholder Deck & Export,Publish automated summary tables in Excel and PDF.,DAS015036,Intermediate,Completed,2026-11-16,2026-11-29,2026-11-27,100
+TSK-1012,Text Preprocessing & Tokenization,Implement regex cleaning and lemmatization utilities.,DAS015037,Beginner,Completed,2026-09-09,2026-09-19,2026-09-18,100
+TSK-1013,TF-IDF Topic Clustering Baseline,Cluster support tickets using TF-IDF and K-Means.,DAS015037,Beginner,Completed,2026-09-21,2026-10-05,2026-10-05,100
+TSK-1014,Named Entity Extraction Evaluation,Benchmark precision/recall on domain entity annotations.,DAS015037,Intermediate,Completed,2026-10-08,2026-10-24,2026-10-22,100
+TSK-1015,Semantic Search Retrieval Prototype,Build cosine similarity index over FAQ embeddings.,DAS015037,Advanced,Completed,2026-10-26,2026-11-15,2026-11-14,100
+TSK-1016,RAG Prompt Guardrails Audit,Test citation grounding and refusal behavior.,DAS015037,Advanced,Under Review,2026-11-16,2026-12-03,,100
+TSK-1017,Deployment Containerization Notes,Document inference dependencies and latency budget.,DAS015037,Intermediate,Not Started,2026-11-26,2026-12-12,,100
+TSK-1018,OpenCV Image Augmentation Pipeline,"Implement reproducible flip, crop, and lighting transforms.",DAS015038,Beginner,Completed,2026-09-10,2026-09-22,2026-09-20,100
+TSK-1019,Defect Dataset Annotation QA,Audit bounding box labels for class imbalance.,DAS015038,Beginner,Completed,2026-09-25,2026-10-10,2026-10-09,100
+TSK-1020,CNN Baseline Classification Study,Train transfer-learning baseline and log confusion matrix.,DAS015038,Intermediate,Completed,2026-10-12,2026-11-01,2026-10-30,100
+TSK-1021,Inference Latency Profiling,Profile batch vs single-frame throughput on CPU.,DAS015038,Intermediate,Under Review,2026-11-03,2026-11-28,,100
+TSK-1022,Edge Quantization Report,Compare FP32 vs INT8 model accuracy drop.,DAS015038,Advanced,In Progress,2026-11-18,2026-12-08,,100
+TSK-1023,Docker & Environment Reproducibility,Standardize requirements pinning and health checks.,DAS015039,Beginner,Completed,2026-09-10,2026-09-24,2026-09-27,100
+TSK-1024,CI Test Automation Script,Configure pytest checks for data validation modules.,DAS015039,Beginner,Under Review,2026-09-28,2026-10-15,,100
+TSK-1025,Model Registry Versioning Spec,Draft schema for tracking model artifacts and metrics.,DAS015039,Intermediate,In Progress,2026-10-16,2026-11-10,,100
+TSK-1026,Drift Monitoring Alert Rules,Implement PSI threshold calculation on batch inputs.,DAS015039,Advanced,Not Started,2026-11-01,2026-11-25,,100
+TSK-1027,Capstone Observability Dashboard,Build latency and error-rate telemetry panel.,DAS015039,Advanced,Not Started,2026-11-18,2026-12-10,,100
+TSK-1028,Time-Series Resampling & Cleaning,Handle irregular sensor intervals and missing timestamps.,DAS015040,Beginner,Completed,2026-09-05,2026-09-18,2026-09-17,100
+TSK-1029,Seasonal Decomposition Analysis,Extract trend and seasonality components for demand data.,DAS015040,Intermediate,Completed,2026-09-20,2026-10-08,2026-10-07,100
+TSK-1030,ARIMA vs Holt-Winters Benchmark,Compare MAPE across rolling forecast origins.,DAS015040,Intermediate,Completed,2026-10-10,2026-10-28,2026-10-26,100
+TSK-1031,Anomaly Detection Thresholding,Detect residual spikes using rolling z-scores.,DAS015040,Advanced,Completed,2026-10-30,2026-11-18,2026-11-17,100
+TSK-1032,Forecast Summary Report Pack,Generate stakeholder PDF summary with charts.,DAS015040,Intermediate,In Progress,2026-11-20,2026-12-05,,100
+TSK-1033,Statistical Hypothesis Testing Lab,Run t-test and chi-square checks on A/B test logs.,DAS015041,Beginner,Completed,2026-09-16,2026-09-30,2026-10-02,100
+TSK-1034,Customer Segmentation Clustering,Perform RFM feature scaling and cluster profiling.,DAS015041,Intermediate,In Progress,2026-10-04,2026-10-25,,100
+TSK-1035,Outlier & Missing Value Audit,Design automated imputation rules for survey data.,DAS015041,Beginner,Not Started,2026-10-26,2026-11-14,,100
+TSK-1036,Interactive KPI Scorecard,Build summary metrics table with filter controls.,DAS015041,Intermediate,Not Started,2026-11-10,2026-12-04,,100
+TSK-1037,Final Business Insights Brief,Summarize actionable findings in PDF format.,DAS015041,Advanced,Not Started,2026-11-22,2026-12-15,,100
+TSK-1038,Corpus Deduplication Script,Remove near-duplicate documents via MinHash.,DAS015042,Beginner,Completed,2026-09-16,2026-09-29,2026-09-28,100
+TSK-1039,Sentiment Classifier Baseline,Train logistic regression baseline on labeled reviews.,DAS015042,Beginner,Completed,2026-10-01,2026-10-18,2026-10-19,100
+TSK-1040,Multilingual Tokenizer Benchmark,Compare subword fertility across 3 languages.,DAS015042,Intermediate,Under Review,2026-10-20,2026-11-12,,100
+TSK-1041,Zero-Shot Classification Audit,Evaluate label calibration across imbalanced classes.,DAS015042,Advanced,In Progress,2026-11-10,2026-11-29,,100
+TSK-1042,NLP Pipeline Documentation,Write API reference and evaluation summary.,DAS015042,Intermediate,Not Started,2026-11-24,2026-12-14,,100
+TSK-1043,Image Quality & Blur Detector,Implement Laplacian variance filter for camera frames.,DAS015043,Beginner,Completed,2026-09-12,2026-09-26,2026-09-24,100
+TSK-1044,Object Detection IoU Evaluator,Compute mAP@0.5 across validation predictions.,DAS015043,Intermediate,Completed,2026-09-28,2026-10-16,2026-10-15,100
+TSK-1045,Video Frame Sampling Pipeline,Extract keyframe candidates with scene-change checks.,DAS015043,Intermediate,Completed,2026-10-18,2026-11-08,2026-11-06,100
+TSK-1046,Real-Time Tracking Benchmark,Evaluate ByteTrack stability under occlusion.,DAS015043,Advanced,In Progress,2026-11-10,2026-12-07,,100
+TSK-1047,Telemetry Schema Validation,Validate incoming JSON event payloads with rules.,DAS015044,Beginner,Completed,2026-09-08,2026-09-22,2026-09-25,100
+TSK-1048,Automated Weekly Digest Script,Aggregate weekly metrics into summary CSV.,DAS015044,Intermediate,In Progress,2026-09-28,2026-10-20,,100
+TSK-1049,Pipeline Error Alerting Hook,Log failed batch runs with retry counters.,DAS015044,Intermediate,Not Started,2026-10-24,2026-11-18,,100
+TSK-1050,Operational Runbook & Export,Document recovery procedures and Excel export.,DAS015044,Advanced,Not Started,2026-11-19,2026-12-09,,100

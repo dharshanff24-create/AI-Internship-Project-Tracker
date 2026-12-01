@@ -1,0 +1,34 @@
+submission_id,task_id,student_id,submitted_date,score,review_status,remarks,activity_note
+SUB-2001,TSK-1001,DAS015035,2026-09-16,94.0,Approved,Clean modular ETL structure with schema checks.,Completed: Python & Pandas Data Pipeline Setup
+SUB-2002,TSK-1002,DAS015035,2026-09-30,92.0,Approved,Thorough statistical summary and outlier checks.,Completed: Exploratory Data Analysis & KPI Metrics
+SUB-2003,TSK-1003,DAS015035,2026-10-16,95.0,Approved,Excellent SaaS color hierarchy and tooltips.,Completed: Interactive Plotly Visualization Suite
+SUB-2004,TSK-1004,DAS015035,2026-11-03,91.0,Approved,"Actionable, deterministic risk rules validated.",Completed: At-Risk Detection Engine & Threshold Logic
+SUB-2005,TSK-1005,DAS015035,2026-11-22,96.0,Approved,Production-grade report layout with embedded charts.,Completed: Automated PDF & Excel Reporting Engine
+SUB-2007,TSK-1007,DAS015036,2026-09-15,96.0,Approved,Zero null leaks after normalization.,Completed: SQL & CSV Data Normalization
+SUB-2008,TSK-1008,DAS015036,2026-10-04,93.0,Approved,Clear cohort heatmaps delivered.,Completed: Cohort Retention Statistical Study
+SUB-2009,TSK-1009,DAS015036,2026-10-23,95.0,Approved,Well-documented feature dictionary.,Completed: Feature Engineering Pipeline
+SUB-2010,TSK-1010,DAS015036,2026-11-12,97.0,Approved,Top cohort score on validation split.,Completed: Gradient Boosting Benchmark
+SUB-2011,TSK-1011,DAS015036,2026-11-27,94.0,Approved,Ready for executive review.,Completed: Executive Stakeholder Deck & Export
+SUB-2012,TSK-1012,DAS015037,2026-09-18,88.0,Approved,Handles noisy punctuation cleanly.,Completed: Text Preprocessing & Tokenization
+SUB-2013,TSK-1013,DAS015037,2026-10-05,85.0,Approved,Good silhouette evaluation.,Completed: TF-IDF Topic Clustering Baseline
+SUB-2014,TSK-1014,DAS015037,2026-10-22,89.0,Approved,Strong error analysis section.,Completed: Named Entity Extraction Evaluation
+SUB-2015,TSK-1015,DAS015037,2026-11-14,87.0,Approved,Fast retrieval latency under 50ms.,Completed: Semantic Search Retrieval Prototype
+SUB-2016,TSK-1016,DAS015037,2026-11-28,84.0,Under Review,Submitted evaluation log; mentor reviewing.,Under Review: RAG Prompt Guardrails Audit
+SUB-2018,TSK-1018,DAS015038,2026-09-20,90.0,Approved,Clean deterministic seed handling.,Completed: OpenCV Image Augmentation Pipeline
+SUB-2019,TSK-1019,DAS015038,2026-10-09,88.0,Approved,Identified 4% mislabeled samples.,Completed: Defect Dataset Annotation QA
+SUB-2020,TSK-1020,DAS015038,2026-10-30,86.0,Approved,Solid baseline accuracy at 91.2%.,Completed: CNN Baseline Classification Study
+SUB-2021,TSK-1021,DAS015038,2026-11-28,82.0,Under Review,Awaiting mentor sign-off on benchmark.,Under Review: Inference Latency Profiling
+SUB-2023,TSK-1023,DAS015039,2026-09-27,71.0,Approved,Submitted 3 days late; baseline passed.,Completed: Docker & Environment Reproducibility
+SUB-2024,TSK-1024,DAS015039,2026-10-15,65.0,Needs Revision,Missing edge-case tests for empty CSVs.,Under Review: CI Test Automation Script
+SUB-2028,TSK-1028,DAS015040,2026-09-17,91.0,Approved,Accurate interpolation validation.,Completed: Time-Series Resampling & Cleaning
+SUB-2029,TSK-1029,DAS015040,2026-10-07,90.0,Approved,Clear visual decomposition plots.,Completed: Seasonal Decomposition Analysis
+SUB-2030,TSK-1030,DAS015040,2026-10-26,92.0,Approved,Well-structured backtesting harness.,Completed: ARIMA vs Holt-Winters Benchmark
+SUB-2031,TSK-1031,DAS015040,2026-11-17,89.0,Approved,Low false-positive rate achieved.,Completed: Anomaly Detection Thresholding
+SUB-2033,TSK-1033,DAS015041,2026-10-02,74.0,Approved,Completed after brief deadline extension.,Completed: Statistical Hypothesis Testing Lab
+SUB-2038,TSK-1038,DAS015042,2026-09-28,83.0,Approved,Reduced corpus redundancy by 18%.,Completed: Corpus Deduplication Script
+SUB-2039,TSK-1039,DAS015042,2026-10-19,80.0,Approved,Good macro-F1 baseline.,Completed: Sentiment Classifier Baseline
+SUB-2040,TSK-1040,DAS015042,2026-11-12,78.0,Under Review,Submitted; minor formatting tweaks requested.,Under Review: Multilingual Tokenizer Benchmark
+SUB-2043,TSK-1043,DAS015043,2026-09-24,89.0,Approved,Accurate threshold calibration.,Completed: Image Quality & Blur Detector
+SUB-2044,TSK-1044,DAS015043,2026-10-15,87.0,Approved,Matches standard COCO IoU logic.,Completed: Object Detection IoU Evaluator
+SUB-2045,TSK-1045,DAS015043,2026-11-06,90.0,Approved,Reduced redundant frames by 62%.,Completed: Video Frame Sampling Pipeline
+SUB-2047,TSK-1047,DAS015044,2026-09-25,72.0,Approved,Passed after schema fixes.,Completed: Telemetry Schema Validation
